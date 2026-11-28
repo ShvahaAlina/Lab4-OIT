@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | saitik.</title>
+    <meta name="description" content="Create a saitik. account.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='6' y='46' font-size='44' font-family='Arial' font-weight='700'%3Es.%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="top">
+    <a href="index.html" class="logo">saitik.</a>
+
+    <!-- Adaptive menu: checkbox + label (no JavaScript) -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle visually-hidden">
+    <label for="menu-toggle" class="menu-btn" aria-label="Open or close menu"></label>
+
+    <div class="header-menu">
+        <nav class="navigation">
+            <a href="index.html#home">Home</a>
+            <div class="nav-dropdown">
+                <a href="shop.html" class="dropdown-link">
+                    Shop <span class="dropdown-arrow">⌄</span>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="shop.html">All products</a>
+                    <a href="shop.html#clothing">Clothing</a>
+                    <a href="shop.html#accessories">Accessories</a>
+                    <a href="shop.html#shoes">Shoes</a>
+                    <a href="shop.html#new">New arrivals</a>
+                </div>
+            </div>
+            <a href="index.html#about">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-icons">
+            <a href="shop.html#search">Search</a>
+            <a href="register.html">Register</a>
+            <a href="cart.html">Bag</a>
+        </div>
+    </div>
+
+    <a href="#signin" class="signin-btn">Sign in</a>
+</header>
+
+<main class="auth-page">
+    <section class="auth-box">
+        <p class="subtitle">JOIN OUR COMMUNITY</p>
+        <h1>Create account</h1>
+        <p class="auth-description">Sign up and discover our collection.</p>
+
+        <form class="auth-form" action="#" method="post">
+            <div class="field">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" autocomplete="name" pattern="[A-Za-zА-Яа-яІіЇїЄєҐґ' ]{2,}" required>
+                <span class="field-hint">Use letters only, at least 2 characters.</span>
+            </div>
+            <div class="field">
+                <label for="reg-email">Email address</label>
+                <input type="email" id="reg-email" name="email"
+                       placeholder="name@example.com" autocomplete="email" required>
+                <span class="field-hint">Enter a valid email, for example name@example.com.</span>
+            </div>
+            <div class="field">
+                <label for="reg-password">Password</label>
+                <input type="password" id="reg-password" name="password"
+                       placeholder="At least 8 characters" autocomplete="new-password" pattern="(?=.*[0-9])(?=.*[A-Za-z]).{8,}" minlength="8" required>
+                <span class="field-hint">At least 8 characters, with a letter and a number.</span>
+            </div>
+            <div class="field">
+                <label for="confirm-password">Confirm password</label>
+                <input type="password" id="confirm-password" name="confirm-password"
+                       placeholder="Repeat your password" autocomplete="new-password" pattern="(?=.*[0-9])(?=.*[A-Za-z]).{8,}" minlength="8" required>
+                <span class="field-hint">At least 8 characters, with a letter and a number.</span>
+            </div>
+
+            <div class="field check">
+                <label for="terms">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    I agree to the terms of use
+                </label>
+                <span class="field-hint">Please accept the terms to continue.</span>
+            </div>
+
+            <button type="submit" class="auth-button">Create account</button>
+        </form>
+
+        <p class="auth-switch">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+        <a href="index.html" class="back-link">← Back to home</a>
+    </section>
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">saitik.</a>
+    <p>Simple things. Beautiful design.</p>
+</footer>
+
+<!-- Sign in modal window (opens with :target, no JavaScript) -->
+<div class="modal" id="signin" role="dialog" aria-modal="true" aria-labelledby="signin-title">
+    <a href="#!" class="modal-backdrop" aria-label="Close sign in window"></a>
+    <div class="modal-box">
+        <a href="#!" class="modal-close" aria-label="Close">✕</a>
+        <p class="subtitle">WELCOME BACK</p>
+        <h2 id="signin-title">Sign in</h2>
+        <p class="auth-description">Enter your details to continue.</p>
+
+        <form class="auth-form" action="#" method="post">
+            <div class="field">
+                <label for="modal-email">Email address</label>
+                <input type="email" id="modal-email" name="email"
+                       placeholder="name@example.com"
+                       autocomplete="email" required>
+                <span class="field-hint">Enter a valid email, for example name@example.com.</span>
+            </div>
+
+            <div class="field">
+                <label for="modal-password">Password</label>
+                <input type="password" id="modal-password" name="password"
+                       placeholder="At least 8 characters"
+                       minlength="8" autocomplete="current-password" required>
+                <span class="field-hint">The password must have at least 8 characters.</span>
+            </div>
+
+            <button type="submit" class="auth-button">Sign in</button>
+        </form>
+
+        <p class="auth-switch">
+            No account yet?
+            <a href="register.html">Create one</a>
+        </p>
+    </div>
+</div>
+
+<a href="#top" class="back-to-top" aria-label="Back to top"
+   title="Back to top">↑</a>
+<script src="script.js"></script>
+</body>
+</html>

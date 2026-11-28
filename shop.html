@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | saitik.</title>
+    <meta name="description" content="Browse all saitik. products: clothing, accessories and shoes.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='6' y='46' font-size='44' font-family='Arial' font-weight='700'%3Es.%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="top">
+    <a href="index.html" class="logo">saitik.</a>
+
+    <!-- Adaptive menu: checkbox + label (no JavaScript) -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle visually-hidden">
+    <label for="menu-toggle" class="menu-btn" aria-label="Open or close menu"></label>
+
+    <div class="header-menu">
+        <nav class="navigation">
+            <a href="index.html#home">Home</a>
+            <div class="nav-dropdown">
+                <a href="shop.html" class="dropdown-link">
+                    Shop <span class="dropdown-arrow">⌄</span>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="shop.html">All products</a>
+                    <a href="shop.html#clothing">Clothing</a>
+                    <a href="shop.html#accessories">Accessories</a>
+                    <a href="shop.html#shoes">Shoes</a>
+                    <a href="shop.html#new">New arrivals</a>
+                </div>
+            </div>
+            <a href="index.html#about">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-icons">
+            <a href="shop.html#search">Search</a>
+            <a href="register.html">Register</a>
+            <a href="cart.html">Bag</a>
+        </div>
+    </div>
+
+    <a href="#signin" class="signin-btn">Sign in</a>
+</header>
+
+<main class="shop-page">
+    <section class="shop-heading" id="new">
+        <p class="subtitle">OUR COLLECTION</p>
+        <h1>Shop all products.</h1>
+        <p>Simple things. Beautiful design.</p>
+    </section>
+
+    <div class="shop-toolbar">
+        <span id="search-results" aria-live="polite">Our products</span>
+        <form class="shop-search" id="search" action="shop.html" method="get" role="search">
+            <label class="visually-hidden" for="product-search">Search products</label>
+            <input
+                type="search"
+                id="product-search"
+                name="q"
+                placeholder="Search products or categories"
+                autocomplete="off">
+            <button type="submit">Search</button>
+        </form>
+    </div>
+
+    <section class="product-grid shop-grid">
+
+        <article class="product-card" id="accessories" data-product-id="everyday-bag">
+            <div class="product-image">
+                <img src="https://i.pinimg.com/736x/8d/0e/6b/8d0e6b662a297313cc4a444b56d041c7.jpg"
+                     alt="Everyday Bag">
+            </div>
+            <div class="product-info">
+                <h3>Everyday Bag</h3>
+                <p>Accessories</p>
+                <span>$49.00</span>
+                <a href="cart.html" class="add-link">Add to bag</a>
+            </div>
+        </article>
+
+        <article class="product-card" id="shoes" data-product-id="classic-sneakers">
+            <div class="product-image">
+                <img src="https://i.pinimg.com/736x/50/4d/76/504d76d4992cd702ca0eba46471b91fd.jpg"
+                     alt="Heels">
+            </div>
+            <div class="product-info">
+                <h3>Heels</h3>
+                <p>Shoes</p>
+                <span>$79.00</span>
+                <a href="cart.html" class="add-link">Add to bag</a>
+            </div>
+        </article>
+
+        <article class="product-card" id="clothing" data-product-id="basic-t-shirt">
+            <div class="product-image">
+                <img src="https://cdn.cosmos.so/2c60a4b6-e1e2-4a9d-b1c3-fb307e176717?format=webp"
+                     alt="T-shirt">
+            </div>
+            <div class="product-info">
+                <h3>T-shirt</h3>
+                <p>Clothing</p>
+                <span>$29.00</span>
+                <a href="cart.html" class="add-link">Add to bag</a>
+            </div>
+        </article>
+
+        <article class="product-card" data-product-id="daily-outfit">
+            <div class="product-image">
+                <img src="https://cdn.cosmos.so/01a14fba-f90e-787a-bb06-a8f67fb4546b?format=webp"
+                     alt="Outfit">
+            </div>
+            <div class="product-info">
+                <h3>Outfit</h3>
+                <p>Clothing</p>
+                <span>$59.00</span>
+                <a href="cart.html" class="add-link">Add to bag</a>
+            </div>
+        </article>
+
+        <article class="product-card" data-product-id="red-sneakers">
+            <div class="product-image">
+                <img src="https://cdn.cosmos.so/a636530d-0ec5-4c22-b537-4689283d5cea?format=webp"
+                     alt="loafers" loading="lazy">
+            </div>
+            <div class="product-info">
+                <h3>loafers</h3>
+                <p>Shoes</p>
+                <span>$89.00</span>
+                <a href="cart.html" class="add-link">Add to bag</a>
+            </div>
+        </article>
+
+        <article class="product-card" data-product-id="city-backpack">
+            <div class="product-image">
+                <img src="https://cdn.cosmos.so/48b7aaa4-b597-4d52-b427-e6cc519251f6?format=webp"
+                     alt="Backpack" loading="lazy">
+            </div>
+            <div class="product-info">
+                <h3>Backpack</h3>
+                <p>Accessories</p>
+                <span>$69.00</span>
+                <a href="cart.html" class="add-link">Add to bag</a>
+            </div>
+        </article>
+
+    </section>
+    <p class="search-empty" id="search-empty" role="status" hidden>
+        No products found. Try another search.
+    </p>
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">saitik.</a>
+    <p>Simple things. Beautiful design.</p>
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+        <a href="register.html">Register</a>
+    </div>
+    <p class="copyright">© 2026 saitik. All rights reserved.</p>
+</footer>
+
+<!-- Sign in modal window (opens with :target, no JavaScript) -->
+<div class="modal" id="signin" role="dialog" aria-modal="true" aria-labelledby="signin-title">
+    <a href="#!" class="modal-backdrop" aria-label="Close sign in window"></a>
+    <div class="modal-box">
+        <a href="#!" class="modal-close" aria-label="Close">✕</a>
+        <p class="subtitle">WELCOME BACK</p>
+        <h2 id="signin-title">Sign in</h2>
+        <p class="auth-description">Enter your details to continue.</p>
+
+        <form class="auth-form" action="#" method="post">
+            <div class="field">
+                <label for="modal-email">Email address</label>
+                <input type="email" id="modal-email" name="email"
+                       placeholder="name@example.com"
+                       autocomplete="email" required>
+                <span class="field-hint">Enter a valid email, for example name@example.com.</span>
+            </div>
+
+            <div class="field">
+                <label for="modal-password">Password</label>
+                <input type="password" id="modal-password" name="password"
+                       placeholder="At least 8 characters"
+                       minlength="8" autocomplete="current-password" required>
+                <span class="field-hint">The password must have at least 8 characters.</span>
+            </div>
+
+            <button type="submit" class="auth-button">Sign in</button>
+        </form>
+
+        <p class="auth-switch">
+            No account yet?
+            <a href="register.html">Create one</a>
+        </p>
+    </div>
+</div>
+
+<a href="#top" class="back-to-top" aria-label="Back to top"
+   title="Back to top">↑</a>
+
+<script>
+    const searchInput = document.querySelector("#product-search");
+    const productCards = [...document.querySelectorAll(".product-card")];
+    const resultMessage = document.querySelector("#search-results");
+    const emptyMessage = document.querySelector("#search-empty");
+    const searchParams = new URLSearchParams(window.location.search);
+
+    searchInput.value = searchParams.get("q") || "";
+
+    function filterProducts() {
+        const query = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        productCards.forEach((card) => {
+            const productText = card.querySelector(".product-info h3").textContent.toLowerCase() + " " +
+                card.querySelector(".product-info p").textContent.toLowerCase();
+            const isMatch = productText.includes(query);
+
+            card.hidden = !isMatch;
+            if (isMatch) visibleCount += 1;
+        });
+
+        resultMessage.textContent = query
+            ? `Found ${visibleCount} of ${productCards.length} products`
+            : "Our products";
+        emptyMessage.hidden = visibleCount > 0;
+    }
+
+    searchInput.addEventListener("input", filterProducts);
+    filterProducts();
+
+    if (window.location.hash === "#search") {
+        searchInput.focus();
+    }
+</script>
+<script src="script.js"></script>
+</body>
+</html>

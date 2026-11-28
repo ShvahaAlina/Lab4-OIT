@@ -1,0 +1,23 @@
+// ===== Colours =====
+$color-ink: #242424;
+$color-paper: #f6f5f2;
+$color-muted: #777777;
+$color-line: #e6e1d8;
+$color-envelope: #d9cfbf;
+$color-envelope-dark: #c8bba6;
+$color-envelope-light: #e6dfd1;
+
+// ===== Type =====
+$font-main: Arial, Helvetica, sans-serif;
+
+// ===== Envelope sizes =====
+$envelope-w: 520px;
+$envelope-h: 400px;
+$card-h: $envelope-h - 40px;
+
+$envelope-h-sm: 340px;
+$card-h-sm: $envelope-h-sm - 40px;
+
+// ===== Motion & breakpoints =====
+$open-time: 0.6s;
+$breakpoint-sm: 600px;

@@ -1,0 +1,273 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #242424;
+  background: #f6f5f2;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 5% 70px;
+}
+
+.toolbar {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 40px;
+  font-size: 13px;
+}
+.toolbar .back {
+  border-bottom: 1px solid #242424;
+  padding-bottom: 3px;
+}
+.toolbar .back:hover {
+  color: #777777;
+}
+
+.print-btn {
+  display: inline-block;
+  padding: 13px 28px;
+  border: 0;
+  background: #242424;
+  color: #ffffff;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.print-btn:hover {
+  background: #555555;
+}
+
+.scene {
+  position: relative;
+  width: min(520px, 92vw);
+  padding-top: 340px;
+}
+@media (max-width: 600px) {
+  .scene {
+    padding-top: 280px;
+  }
+}
+
+.hint {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 28px;
+  font-size: 13px;
+  color: #777777;
+  transition: opacity 0.3s;
+}
+@media (max-width: 600px) {
+  .hint {
+    height: 280px;
+  }
+}
+
+.envelope {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 400px;
+  background: #d9cfbf;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14);
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .envelope {
+    height: 340px;
+  }
+}
+
+.flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 52%;
+  background: #c8bba6;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top center;
+  z-index: 3;
+  transition: transform 0.6s ease 0.5s, z-index 0s 0.8s;
+}
+
+.pocket {
+  position: absolute;
+  inset: 0;
+  background: #e6dfd1;
+  clip-path: polygon(0 0, 50% 52%, 100% 0, 100% 100%, 0 100%);
+  z-index: 4;
+}
+
+.card {
+  position: absolute;
+  top: 20px;
+  left: 4%;
+  width: 92%;
+  height: 360px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 28px 34px;
+  background: #ffffff;
+  border: 1px solid #e6e1d8;
+  text-align: center;
+  transition: transform 0.6s ease;
+}
+@media (max-width: 600px) {
+  .card {
+    height: 300px;
+    gap: 10px;
+    padding: 20px 18px;
+  }
+}
+.card .eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #777777;
+}
+.card h1 {
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+}
+@media (max-width: 600px) {
+  .card h1 {
+    font-size: 26px;
+  }
+}
+.card .lead {
+  font-size: 13px;
+  color: #777777;
+}
+.card .details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid #e6e1d8;
+  border-bottom: 1px solid #e6e1d8;
+  font-size: 13px;
+}
+@media (max-width: 600px) {
+  .card .details {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 10px 0;
+    font-size: 12px;
+  }
+}
+.card .details dt {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #777777;
+}
+.card .details dd {
+  font-weight: bold;
+}
+.card .rsvp {
+  font-size: 12px;
+  color: #777777;
+}
+.card .brand {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: -2px;
+}
+
+.open-toggle:checked ~ .hint {
+  opacity: 0;
+}
+
+.open-toggle:focus-visible ~ .envelope {
+  outline: 2px solid #242424;
+  outline-offset: 6px;
+}
+
+.open-toggle:checked ~ .envelope .flap {
+  transform: rotateX(180deg);
+  z-index: 1;
+  transition: transform 0.6s ease, z-index 0s 0.3s;
+}
+.open-toggle:checked ~ .envelope .card {
+  transform: translateY(-100%);
+  transition: transform 0.8s ease 0.5s;
+}
+
+@media print {
+  @page {
+    margin: 15mm;
+  }
+  .toolbar,
+  .hint {
+    display: none;
+  }
+  body {
+    background: #ffffff;
+  }
+  .stage {
+    min-height: 0;
+    padding: 0;
+  }
+  .scene {
+    width: 100%;
+    padding-top: 0;
+  }
+  .envelope {
+    height: auto;
+    background: none;
+    box-shadow: none;
+  }
+  .flap,
+  .pocket {
+    display: none;
+  }
+  .card {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding: 40px;
+    border: 2px solid #242424;
+    transform: none !important;
+  }
+}/*# sourceMappingURL=invitation.css.map */

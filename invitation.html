@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitation | saitik.</title>
+    <meta name="description" content="Invitation to the saitik. winter collection preview.">
+    <!-- invitation.css is compiled from invitation.scss (Sass) -->
+    <link rel="stylesheet" href="invitation.css">
+</head>
+<body>
+
+<main class="stage">
+    <div class="toolbar">
+        <a href="index.html" class="back">← Back to shop</a>
+        <button type="button" class="print-btn" onclick="window.print()">Print invitation</button>
+    </div>
+
+    <div class="scene">
+        <input type="checkbox" id="open-envelope" class="open-toggle visually-hidden">
+        <p class="hint">Click the envelope to open it</p>
+
+        <label for="open-envelope" class="envelope" aria-label="Open or close the envelope">
+            <span class="flap"></span>
+
+            <article class="card">
+                <p class="eyebrow">YOU ARE INVITED</p>
+                <h1>Winter collection preview</h1>
+                <p class="lead">Join us for the first look at our new collection, with tea and good company.</p>
+
+                <dl class="details">
+                    <div>
+                        <dt>DATE</dt>
+                        <dd>12 December 2026</dd>
+                    </div>
+                    <div>
+                        <dt>TIME</dt>
+                        <dd>18:00</dd>
+                    </div>
+                    <div>
+                        <dt>PLACE</dt>
+                        <dd>saitik. studio, Chernivtsi</dd>
+                    </div>
+                </dl>
+
+                <p class="rsvp">Please reply by 5 December: hello@saitik.example</p>
+                <p class="brand">saitik.</p>
+            </article>
+
+            <span class="pocket"></span>
+        </label>
+    </div>
+</main>
+
+</body>
+</html>
